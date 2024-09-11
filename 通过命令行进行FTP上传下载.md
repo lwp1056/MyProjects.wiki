@@ -1,6 +1,7 @@
 1、 在命令行连接FTP服务器：ftp ftp服务器url
 在这里插入图片描述
 
+
 2、从FTP服务器下载文件：mget 下载的文件名（ftp）
 Transfer complete表示下载完成。
 在这里插入图片描述
